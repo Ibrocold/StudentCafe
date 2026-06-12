@@ -1,0 +1,14 @@
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\obj\Debug\net10.0\HumberCafe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\obj\Debug\net10.0\HumberCafe.AssemblyInfoInputs.cache
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\obj\Debug\net10.0\HumberCafe.AssemblyInfo.cs
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\obj\Debug\net10.0\HumberCafe.csproj.CoreCompileInputs.cache
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\bin\Debug\net10.0\HumberCafe.exe
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\bin\Debug\net10.0\HumberCafe.deps.json
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\bin\Debug\net10.0\HumberCafe.runtimeconfig.json
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\bin\Debug\net10.0\HumberCafe.dll
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\bin\Debug\net10.0\HumberCafe.pdb
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\obj\Debug\net10.0\HumberCafe.dll
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\obj\Debug\net10.0\refint\HumberCafe.dll
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\obj\Debug\net10.0\HumberCafe.pdb
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\obj\Debug\net10.0\HumberCafe.genruntimeconfig.cache
+C:\Users\ibrah\source\repos\HumberCafe\HumberCafe\obj\Debug\net10.0\ref\HumberCafe.dll
